@@ -1,6 +1,6 @@
 bl_info = {
     "name": "External Action Loader",
-    "author": "Mrt-2833",
+    "author": "Mrt-28",
     "version": (1, 3),
     "blender": (4, 0, 0),
     "location": "Asset Browser > Right-Click Menu & Side Panel",
